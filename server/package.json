@@ -1,0 +1,15 @@
+{
+  "name": "auto-fill-server",
+  "version": "1.0.0",
+  "description": "Development server that receives HTML from the Auto-Fill extension and logs it.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2"
+  }
+}

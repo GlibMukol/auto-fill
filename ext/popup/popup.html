@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto-Fill</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Auto-Fill</h1>
+
+      <!-- Status -->
+      <div id="status" class="status idle">Idle — click "Grab &amp; Send" to start</div>
+
+      <!-- API URL input -->
+      <div class="field-group">
+        <label for="apiUrl">API Endpoint</label>
+        <input type="url" id="apiUrl" placeholder="https://your-api.com/analyze" />
+      </div>
+
+      <!-- Primary action -->
+      <button id="btnGrab" class="btn btn-primary">Grab &amp; Send</button>
+
+      <!-- HTML section -->
+      <details id="htmlSection" hidden>
+        <summary>Grabbed HTML <span id="htmlSize"></span></summary>
+        <textarea id="htmlPreview" readonly rows="5"></textarea>
+        <div class="btn-row">
+          <button id="btnCopyHtml" class="btn btn-secondary">Copy HTML</button>
+          <button id="btnDownloadHtml" class="btn btn-secondary">Download .html</button>
+        </div>
+      </details>
+
+      <!-- Script section -->
+      <div id="scriptSection" hidden>
+        <label for="scriptPreview">Script returned by API</label>
+        <textarea id="scriptPreview" readonly rows="6"></textarea>
+        <div class="btn-row">
+          <button id="btnCopyScript" class="btn btn-secondary">Copy Script</button>
+          <button id="btnRun" class="btn btn-danger">Run Script on Page</button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div id="result" hidden></div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
